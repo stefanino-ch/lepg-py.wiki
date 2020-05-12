@@ -7,6 +7,7 @@ Versions
 The version published here is the successor of the old lepg written in tcl/tk. 
 
 **There are two branches currently**
+
 [PreProcessor Support](https://github.com/stefanino-ch/lepg-py/tree/PreProcessor-Support)
 This is the first version showing how the new development would look like. It provides only functionality to edit the pre processor file and process it. 
 
@@ -20,6 +21,7 @@ WICHTIG: es ist wichtig all die Parameter zu verstehen. Die Online Hilfe von lep
 Versions
 
 **Aktuell gibt es zwei Versionen**
+
 [PreProcessor Support](https://github.com/stefanino-ch/lepg-py/tree/PreProcessor-Support)
 Die erste Version welche zeigt wie das Programm neu aussehen wird. Unterstützt wird hier nur der Pre-Processor.  
 
