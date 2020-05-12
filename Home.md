@@ -1,4 +1,5 @@
 # LEparagliding gui (lepg)
+_**NEW Python version**_
 
 ## Englisch description
 An extension to the work of Pere Casellas published on laboratoridenvol.com/ Pere does all the executables for the calculation of paraglider plans. Lepg is just a frontend which helps you to edit the input parameters easier. IMPORTANT: to understand all the parameters please consult the manual on the original site.
