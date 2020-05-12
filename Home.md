@@ -2,8 +2,13 @@
 _**NEW Python version**_
 
 ## Englisch description
-An extension to the work of Pere Casellas published on laboratoridenvol.com/ Pere does all the executables for the calculation of paraglider plans. Lepg is just a frontend which helps you to edit the input parameters easier. IMPORTANT: to understand all the parameters please consult the manual on the original site.
-Versions
+An extension to the work of Pere Casellas published on laboratoridenvol.com/
+
+Pere does all the executables for the calculation of paraglider plans. 
+
+Lepg is just a frontend which helps you to edit the input parameters easier. IMPORTANT: to understand all the parameters please consult the manual on the original site.
+
+###Versions
 
 The version published here is the successor of the old lepg written in tcl/tk. 
 
@@ -17,9 +22,13 @@ This is the version which will hopefully grow fast and providing on the long run
 
 ## Deutsche Beschreibung
 
-Eine Erweiterung zur Arbeit von Pere Casellas publiziert auf laboratoridenvol.com/ Pere hat zwei Berechnungsprogramme für die Herstellung von Paraglidern gemacht. Lepg ist eine Erweiterung zu diesen Programmen von Pere, es hilft bei der Bearbeitung der Eingabeparameter.
+Eine Erweiterung zur Arbeit von Pere Casellas publiziert auf laboratoridenvol.com/.
+
+Pere hat zwei Berechnungsprogramme für die Herstellung von Paraglidern gemacht. Lepg ist eine Erweiterung zu diesen Programmen von Pere, es hilft bei der Bearbeitung der Eingabeparameter.
+
 WICHTIG: es ist wichtig all die Parameter zu verstehen. Die Online Hilfe von lepg ist aktuell unvollständig, das komplette Manual findet man auf Peres Webseite.
-Versions
+
+### Versions
 
 **Aktuell gibt es zwei Versionen**
 
