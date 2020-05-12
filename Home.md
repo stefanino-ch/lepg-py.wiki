@@ -28,7 +28,7 @@ Pere hat zwei Berechnungsprogramme für die Herstellung von Paraglidern gemacht.
 
 WICHTIG: es ist wichtig all die Parameter zu verstehen. Die Online Hilfe von lepg ist aktuell unvollständig, das komplette Manual findet man auf Peres Webseite.
 
-### Versions
+### Versionen
 
 **Aktuell gibt es zwei Versionen**
 
