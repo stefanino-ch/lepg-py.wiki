@@ -8,7 +8,7 @@ Pere does all the executables for the calculation of paraglider plans.
 
 Lepg is just a frontend which helps you to edit the input parameters easier. IMPORTANT: to understand all the parameters please consult the manual on the original site.
 
-###Versions
+### Versions
 
 The version published here is the successor of the old lepg written in tcl/tk. 
 
