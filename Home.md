@@ -14,11 +14,11 @@ The version published here is the successor of the old lepg written in tcl/tk.
 
 **There are two branches currently**
 
-[PreProcessor Support](https://github.com/stefanino-ch/lepg-py/tree/PreProcessor-Support)
+[stable](https://github.com/stefanino-ch/lepg-py/tree/stable)
 This is the first version showing how the new development would look like. It provides only functionality to edit the pre processor file and process it. 
 
-[master](https://github.com/stefanino-ch/lepg-py/tree/master) 
-This is the version which will hopefully grow fast and providing on the long run also the support for the lep processor. 
+[latest](https://github.com/stefanino-ch/lepg-py/tree/latest) 
+This is the current development version grow fast and providing on the long run also the support for the lep processor. Use this if you want to see how far the development has been progressed, BUT BE AWARE that this is work in progress an can be unstable. 
 
 ## Deutsche Beschreibung
 
@@ -32,8 +32,8 @@ WICHTIG: es ist wichtig all die Parameter zu verstehen. Die Online Hilfe von lep
 
 **Aktuell gibt es zwei Versionen**
 
-[PreProcessor Support](https://github.com/stefanino-ch/lepg-py/tree/PreProcessor-Support)
+[stable](https://github.com/stefanino-ch/lepg-py/tree/stable)
 Die erste Version welche zeigt wie das Programm neu aussehen wird. Unterstützt wird hier nur der Pre-Processor.  
 
-[master](https://github.com/stefanino-ch/lepg-py/tree/master) 
-Diese Version, welche hoffentlich rasch wachsen wird, soll am Schluss auch die Unterstützung für den lep Prozessor bieten. 
+[latest](https://github.com/stefanino-ch/lepg-py/tree/latest) 
+Diese Version, welche hoffentlich rasch wachsen wird, ist die aktuelle Entwicklungsversion. Benutze diese Version wenn Du sehen willst wie weit fortgeschritten die Entwicklung ist. ABER SEI GEWARNT es kann Fehler und unstabile Zustände während der Ausführung geben!
