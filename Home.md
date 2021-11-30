@@ -2,7 +2,7 @@
 _**NEW Python version**_
 
 ## Englisch description
-An extension to the work of Pere Casellas published on laboratoridenvol.com/
+An extension to the work of Pere Casellas published on [laboratoridenvol.com](http://www.laboratoridenvol.com/).
 
 Pere does all the executables for the calculation of paraglider plans. 
 
@@ -22,7 +22,7 @@ This is the current development version grow fast and providing on the long run 
 
 ## Deutsche Beschreibung
 
-Eine Erweiterung zur Arbeit von Pere Casellas publiziert auf laboratoridenvol.com/.
+Eine Erweiterung zur Arbeit von Pere Casellas publiziert auf [laboratoridenvol.com](http://www.laboratoridenvol.com/).
 
 Pere hat zwei Berechnungsprogramme für die Herstellung von Paraglidern gemacht. Lepg ist eine Erweiterung zu diesen Programmen von Pere, es hilft bei der Bearbeitung der Eingabeparameter.
 
